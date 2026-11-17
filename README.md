@@ -2,7 +2,15 @@
 Mobility-aware for Air-Ground Integrated Network (AGIN). Phương pháp nhận thức tính di động cho mạng truyền thông tích hợp bầu trời - mặt đất.
 
 # Reference github: 
-Repository này có tham khảo code từ link: https://github.com/minhnguyen27823/SAGIN-problem-optimization. Ngoài ra, chúng tôi đã tinh chỉnh một vài hàm để tối ưu việc huấn luyện trên GPU (CUDA). This code is adapted from link: https://github.com/minhnguyen27823/SAGIN-problem-optimization. Moreover, we refine some functions for faster training on GPU (CUDA)
+Repository này có tham khảo code từ link: https://github.com/minhnguyen27823/SAGIN-problem-optimization. Ngoài ra, chúng tôi đã tinh chỉnh một vài hàm để tối ưu việc huấn luyện trên GPU (CUDA). 
+
+Chúng tôi khuyến khích train trên notebook kaggle vì sử dụng được GPU tối đa 12 tiếng / phiên.
+
+This code is adapted from link: https://github.com/minhnguyen27823/SAGIN-problem-optimization. Moreover, we refine some functions for faster training on GPU (CUDA).
+
+We recommend training on kaggle notebook because of utilizing powerful GPU up to 12 hours per session.
+
+
 
 # Some oustanding information/ results 
 1. Kiến trúc về AGIN (AGIN Architecture)
@@ -17,7 +25,7 @@ b. Tệp train không chứa nhận thức về bản đồ mây cho UAV: train_
 3. Biểu đồ phần thưởng qua 2000 episode (Episode Reward)
 ![Architecture](assets/training_learning_curve.png)
 
-4. Đánh giá mô hình qua kịch bản test (Test phase), chúng tôi chọn lựa tại episode 1250 vì cho phần thưởng cao nhất dựa trên biểu đồ phần thưởng
+4. Đánh giá mô hình qua việc chạy mô phỏng (Evaluate model via test phase)
 
 a. Clip Demo 
 
@@ -41,4 +49,3 @@ b. Các kết quả đáng chú ý (Outstanding results)
 
 ![Architecture](assets/compare_baseline2.png)
 
-Chúng tôi khuyến khích train trên notebook kaggle vì sử dụng được GPU tối đa 12 tiếng / phiên

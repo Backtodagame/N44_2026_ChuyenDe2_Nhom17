@@ -237,8 +237,8 @@ def perform_user_association(n_uavs, n_users,uav_pos, user_pos_t, region_t, HAP_
         CFSO_remaining = CFSO.clone()
         dists = torch.linalg.norm(user_pos_t[:,:2].unsqueeze(1) - uav_pos[:,:2],dim=2) #([n_users, n_uavs])
         is_user_in_uav_range = dists <= uav_radius_coverage
-        all_uav_rates = rf.cal_R_FP_batch(ue_pos_t=user_pos_t, fp_pos= uav_pos, base_station='uav')
-        hap_rates     = rf.cal_R_FP_batch(ue_pos_t=user_pos_t, fp_pos= HAP_position, base_station='hap')
+        all_uav_rates = rf.cal_R_FP_batch(n_users,ue_pos_t=user_pos_t, fp_pos= uav_pos, base_station='uav')
+        hap_rates     = rf.cal_R_FP_batch(n_users,ue_pos_t=user_pos_t, fp_pos= HAP_position, base_station='hap')
         is_uav_rate_better_than_hap = all_uav_rates > hap_rates
         valid = is_user_in_uav_range & is_uav_rate_better_than_hap  #([n_user, n_uav])
         alpha = torch.zeros((n_users,n_uavs), dtype=torch.bool,device=device)
