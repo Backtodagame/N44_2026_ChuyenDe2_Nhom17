@@ -77,6 +77,7 @@ def train(device=device):
         )
         # print(alpha0.shape)
         obs_vec = build_observation_vector(
+            n_uavs,
             uav_pos, user_pos_0, cell_clwc_0, alpha0, beta0
             ) # ([3,134]) # 3 stands for n_uavs, 134 stands for obs_vec length
 
@@ -99,9 +100,11 @@ def train(device=device):
             next_user_pos_t = user_pos[:,next_t,:]
 
             rewards, alpha, beta, _,_ = user_association_and_calculate_reward(
+                n_uavs, n_users,
                 uav_pos, next_user_pos_t, next_region_t, hap_pos,device
                 )
             next_obs_vec = build_observation_vector(
+                n_uavs,
                 uav_pos, next_user_pos_t,next_cell_clwc_t, alpha,beta
                 ) 
 
@@ -226,15 +229,17 @@ def evaluate_trained_policy(
         with torch.no_grad():
             actions = [Q_nets[i](obs_vec[i]).argmax().item() for i in range(n_uavs)]
 
-        uav_pos = move_uav(uav_pos, actions)
+        uav_pos = move_uav(uav_pos, actions,STEP)
         next_t = min(t+1, n_steps_test -1)
         next_region_t, next_cell_clwc_t = get_cloudmap_t(next_t, cloud_map)
         next_user_pos_t = user_pos[:,next_t,:]
         rewards, alpha, beta, RUAV, CFSO = user_association_and_calculate_reward(
+            n_uavs, n_users,
             uav_pos, next_user_pos_t, next_region_t, hap_pos, device
         )
 
         obs_vec = build_observation_vector(
+            n_uavs,
             uav_pos, next_user_pos_t, next_cell_clwc_t,alpha, beta
             )
         uav_rewards.append(rewards)
