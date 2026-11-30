@@ -1,6 +1,13 @@
 # N44_2026_ChuyenDe2_Nhom17
 Mobility-aware for Air-Ground Integrated Network (AGIN). Phương pháp nhận thức tính di động cho mạng truyền thông tích hợp bầu trời - mặt đất.
+Mục tiêu của dự án là nghiên cứu phương pháp nhận thức tính di động nhằm nâng cao hiệu năng truyền thông giữa UE/UAV bằng cách sử dụng mạng truyền thông tích hợp bầu trời – mặt đất trong các hệ thống 5G/ B5G. Đề tài tập trung trọng tâm vào thuật toán học tăng cường sâu đa tác tử (Multi-Agent Deep Reinforcement Learning - MADRL) để tối ưu vị trí các UAV trong môi trường động để cải thiện chất lượng dịch vụ. Cụ thể đề tài hướng đến các mục tiêu sau: 
+1. Xây dựng mô hình truyền thông UE/UAV tích hợp mạng bầu trời – mặt đất trong môi trường động; 
 
+2. Thiết kế thuật toán MADRL nhằm tối ưu vị trí cho các UAV theo thời gian thực nhằm cải thiện chất lượng kết nối; 
+
+3. Đánh giá hiệu năng hệ thống theo tiêu chí thông lượng, vùng phủ sóng, và độ ổn định. Đồng thời so sánh với các thuật toán tham chiếu.
+
+Với ý nghĩa nâng cao hiệu năng mạng truyền thông trong mạng truyền thông vệ tinh, hệ thống hướng đến mục tiêu trở thành một phương pháp nghiên cứu về tính ứng dụng của Trí tuệ nhân tạo trong cải thiện hiệu năng cho mạng 5G/B5G.
 
 # Thông tin nổi bật
 1. Kiến trúc AGIN (AGIN Architecture)
@@ -62,12 +69,12 @@ IEEE Network, vol. 32, no. 5, pp. 25–31, 2018.
 
 [10] T. V. Nguyen, H. D. Le, V. Mai, S. R., and A. T. Pham, “Deep reinforce-ment learning for uav placement over mixed fso/rf-based non-terrestrial networks,” in 2024 IEEE VTS Asia Pacific Wireless Communications Symposium (APWCS), 2024, pp. 1–5.
 
-[12] https://github.com/minhnguyen27823/SAGIN-problem-optimization
+[11] https://github.com/minhnguyen27823/SAGIN-problem-optimization
 
-[13] M. Volodymyr et al., “Human-level control through deep reinforcement learning,” Nature, vol. 518, pp. 529–533, 2015.
+[12] M. Volodymyr et al., “Human-level control through deep reinforcement learning,” Nature, vol. 518, pp. 529–533, 2015.
 
-[14] T. Camp, J. Boleng, and V. Davies, “A survey of mobility models for ad hoc network research,” Wireless Communications and Mobile Computing, vol. 2, no. 5, pp. 483–502, 2002.
+[13] T. Camp, J. Boleng, and V. Davies, “A survey of mobility models for ad hoc network research,” Wireless Communications and Mobile Computing, vol. 2, no. 5, pp. 483–502, 2002.
 
-[15] A. Al-Hourani, S. Kandeepan, and S. Lardner, “Optimal LAP altitude for maximum coverage,” IEEE Wireless Communications Letters, vol. 3, no. 6, pp. 569–572, 2014.
+[14] A. Al-Hourani, S. Kandeepan, and S. Lardner, “Optimal LAP altitude for maximum coverage,” IEEE Wireless Communications Letters, vol. 3, no. 6, pp. 569–572, 2014.
 
-[16] I. I. Kim, B. McArthur, and E. Korevaar, “Comparison of laser beam propagation at 785 nm and 1550 nm in fog and haze for optical wireless communications,” in Proc. SPIE 4214, Optical Wireless Communications III, pp. 26–37, 2001.
+[15] I. I. Kim, B. McArthur, and E. Korevaar, “Comparison of laser beam propagation at 785 nm and 1550 nm in fog and haze for optical wireless communications,” in Proc. SPIE 4214, Optical Wireless Communications III, pp. 26–37, 2001.
